@@ -61,7 +61,9 @@ Next steps:
 
 1. [Connect your site](docs/connect-your-site.md) with one script tag.
 2. Add your billing tool's webhook secret. See [Configuration](docs/configuration.md).
-3. Put it on a server with HTTPS. See [DEPLOY.md](DEPLOY.md) or the [self-host guide](https://affiliatetracking.co/self-host).
+3. Put it on a server with HTTPS. See [DEPLOY.md](DEPLOY.md) or the [self-host guide](https://affiliatetracking.co/self-host), or deploy it on your own server with Appdonia:
+
+[![Deploy on Appdonia](https://appdonia.com/images/badges/deploy-on-appdonia.svg)](https://appdonia.com/self-host/affiliatetracking)
 
 ## Switching from another affiliate tool
 
